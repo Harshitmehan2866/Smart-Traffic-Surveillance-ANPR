@@ -1,0 +1,3 @@
+Timestamp,Vehicle Type,Plate Number,Zone Entry,Status
+2026-11-30 16:28:54,car,6J014U5965,True,POTENTIAL VIOLATION
+2026-11-30 16:28:54,motorcycle,Not detected,False,NORMAL

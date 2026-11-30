@@ -1,0 +1,7 @@
+path: /kaggle/working/IURS_YOLO
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+  0: Number-Plate
