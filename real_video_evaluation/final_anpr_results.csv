@@ -1,0 +1,11 @@
+Track ID,Vehicle Type,Plate Number,OCR Confidence,Recognition Status
+1,truck,ANZLOAN017RANTEED,0.945,Unverified OCR
+2,motorcycle,D2SSCINO65086,0.704,Unverified OCR
+16,truck,DLTRP7362,0.91,Unverified OCR
+64,motorcycle,DFC05086,0.488,Unverified OCR
+74,motorcycle,IND08047HDLI4T,0.759,Unverified OCR
+85,truck,DLHOZSBR,0.913,Unverified OCR
+101,motorcycle,DLZSBRT016,0.51,Unverified OCR
+102,motorcycle,DLTATD8047,0.697,Unverified OCR
+104,motorcycle,CULJ3GDL76,0.365,Unverified OCR
+114,motorcycle,17388CWLSER,0.464,Unverified OCR

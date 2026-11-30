@@ -1,0 +1,51 @@
+
+SMART TRAFFIC SURVEILLANCE AND ANPR SYSTEM
+REAL-WORLD VIDEO TEST REPORT
+============================================
+
+VIDEO DETAILS
+-------------
+Source: new_anpr_viedeo.mp4
+Resolution: 2560 x 1440
+Original FPS: 59.94
+Duration: 10.61 seconds
+
+ANNOTATED OUTPUT
+----------------
+File: ANPR_Real_Traffic_Annotated.mp4
+Frames processed: 318
+Output FPS: 29.97
+Resolution: 2560 x 1440
+
+SYSTEM RESULTS
+--------------
+Number plate detections: 908
+Vehicle tracking observations: 1684
+Plate-vehicle associations: 881
+Unassociated plate detections: 27
+OCR readings: 19
+Multi-frame OCR readings: 33
+Consolidated ANPR results: 10
+
+PIPELINE
+--------
+1. YOLO11 number plate detection
+2. YOLO vehicle detection
+3. ByteTrack vehicle tracking
+4. Plate-to-vehicle association
+5. EasyOCR text recognition
+6. Annotated video generation
+
+IMPORTANT LIMITATIONS
+---------------------
+- OCR outputs are raw predictions and are not ground-truth verified.
+- No ground-truth plate transcription was available for this video.
+- OCR confidence does not guarantee correct plate text.
+- Plate-to-vehicle association is based on geometric matching.
+- Results demonstrate a working prototype, not a production-ready
+  traffic enforcement system.
+
+TECHNOLOGIES
+------------
+Python, YOLO11, Ultralytics, OpenCV, EasyOCR,
+ByteTrack, Pandas and Kaggle GPU.
