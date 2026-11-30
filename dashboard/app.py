@@ -13,8 +13,12 @@ st.set_page_config(
 st.title("🚦 Smart Traffic Surveillance & ANPR")
 st.caption("AI-powered vehicle detection, number plate recognition and zone monitoring")
 
-CSV_PATH = "/kaggle/working/ANPR_Evidence/traffic_records.csv"
-IMAGE_PATH = "/kaggle/working/ANPR_Evidence/violation_evidence.jpg"
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+CSV_PATH = BASE_DIR / "reports" / "traffic_records.csv"
+IMAGE_PATH = BASE_DIR / "evidence" / "violation_evidence.jpg"
 
 if os.path.exists(CSV_PATH):
     df = pd.read_csv(CSV_PATH)
