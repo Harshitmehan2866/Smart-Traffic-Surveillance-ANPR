@@ -1,5 +1,7 @@
-# Real Video Evaluation
+## Real-World Video Demonstration
 
-This folder contains the evaluation results from testing the Smart Traffic Surveillance and ANPR system on real moving traffic footage.
+The system was tested on actual moving traffic footage. The annotated output demonstrates vehicle detection, ByteTrack tracking, number plate localization, vehicle–plate association, and OCR predictions.
 
-The experiment includes vehicle tracking, number plate detection, plate-to-vehicle association, OCR predictions, and annotated video evidence.
+**[▶ Watch the Annotated ANPR Traffic Video](https://drive.google.com/file/d/1GgLPX1AdF0f_kC1eWfCfvyj8hqfZXx-s/view?usp=sharing)**
+
+*Note: The video is hosted on Google Drive due to its large file size (approximately 139 MB).*
